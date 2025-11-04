@@ -30,10 +30,12 @@ public class ArithmeticPresentationLayer {
     private Multiplier multiplier;
     private Squarer squarer;
 
+    @Autowired
     public void setMultiplier(Multiplier multiplier) {
         this.multiplier = multiplier;
     }
 
+    @Autowired
     public ArithmeticPresentationLayer(Squarer squarer) {
         this.squarer = squarer;
     }
